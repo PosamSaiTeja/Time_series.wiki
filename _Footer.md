@@ -1,6 +1,6 @@
-# ** Auto-Regressive Integrated Moving Average**
+# Auto-Regressive Integrated Moving Average
 
-## **  ARIMA models: **
+##   ARIMA models: 
 Auto-Regressive Integrated Moving Averages 
 Are an adaptation of discrete-time filtering methods developed in 1930’s-1940’s by electrical engineers (Norbert Wiener et al.) 
 Statisticians George Box and Gwilym Jenkins developed systematic methods for applying them to business & economic data in the 1970’s (hence the name “Box-Jenkins models”)
@@ -21,11 +21,11 @@ This is called an “ARIMA(p,d,q)” model
 The model may also include a constant term (or not)
 
 **## ARIMA forecasting equation**
-Let Y denote the original series
-Let y denote the differenced (stationarized) series
-No difference (d=0): y t = Y t
-First difference (d=1): y t = Y t -Y t-1
-Second difference (d=2):
+* Let Y denote the original series
+* Let y denote the differenced (stationarized) series
+* No difference (d=0): y t = Y t
+* First difference (d=1): y t = Y t -Y t-1
+* Second difference (d=2):
  y t = (Y t  Y t-1 )  (Y t-1  Y t-2 )
      = Y t  2Y t-1 + Y t-2
 
@@ -54,7 +54,7 @@ coefficient is near 1, the series returns to its mean slowly.
 coefficients determines the speed of mean reversion, and
 the series may also show an oscillatory pattern.
 
-Interpretation of MA terms
+**Interpretation of MA terms**
 • A series displays moving-average (MA) behavior if
 it apparently undergoes random “shocks” whose
 effects are felt in two or more consecutive periods.
@@ -64,7 +64,7 @@ period’s shock that is still felt in the current period.
 the shock two periods ago that is still felt in the current
 period, and so on.
 
-AR or MA? It depends!
+**AR or MA? It depends!**
 • Whether a series displays AR or MA behavior often
 depends on the extent to which it has been
 differenced.
@@ -77,7 +77,7 @@ signature will emerge
 autocorrelation at lag 1, don’t difference again
 
 
-Model-fitting steps
+**Model-fitting steps**
 1. Determine the order of differencing
 2. Determine the numbers of AR & MA terms
 3. Fit the model—check to see if residuals are
@@ -89,7 +89,7 @@ spectrum” by appropriate choices of differencing and
 AR/MA terms, until you reach the center (white noise).
 
 
-Technical issues
+**Technical issues**
 • Backforecasting
 – Estimation algorithm begins by forecasting
 backward into the past to get start-up values
