@@ -12,7 +12,7 @@ ARIMA -A series which needs to be differenced to be made stationary is an “int
  ARIMA-Lags of the stationarized series are called “autoregressive” (AR) terms.
 ARIMA-Lags of the forecast errors are called “moving average” (MA) terms.
 
-**## ARIMA terminology:**
+**ARIMA terminology:**
 A non-seasonal ARIMA model can be (almost) completely summarized by three numbers:
 p = the number of autoregressive terms
 d = the number of nonseasonal differences
@@ -20,7 +20,7 @@ q = the number of moving-average terms
 This is called an “ARIMA(p,d,q)” model
 The model may also include a constant term (or not)
 
-**## ARIMA forecasting equation**
+**ARIMA forecasting equation**
 * Let Y denote the original series
 * Let y denote the differenced (stationarized) series
 * No difference (d=0): y t = Y t
