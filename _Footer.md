@@ -41,22 +41,21 @@ Some series are better fitted by AR terms, others are better fitted by MA terms 
 
 **Rough rules of thumb:**
 
-– If the stationarized series has positive autocorrelation at lag 1,AR terms often work best. If it has negative autocorrelation at lag 1,
-MA terms often work best.
-– An MA(1) term often works well to fine-tune the effect of anonseasonal difference, while an AR(1) term often works well to compensate for the lack of a nonseasonal difference, so the choice between them may depend on whether a difference has been used.
+If the stationarized series has positive autocorrelation at lag 1,AR terms often work best. If it has negative 
+ autocorrelation at lag 1,
+ MA terms often work best.
+An MA(1) term often works well to fine-tune the effect of anonseasonal difference, while an AR(1) term often 
+ works well to compensate for the lack of a nonseasonal difference, so the choice between them may depend on 
+ whether a difference has been used.
 
 **Interpretation of AR terms**
 
-• A series displays autoregressive (AR) behavior if it
-apparently feels a “restoring force” that tends to pull it
-back toward its mean.
-• In an AR(1) model, the AR(1) coefficient determines how
-fast the series tends to return to its mean. If the coefficient is
-near zero, the series returns to its mean quickly; if the
-coefficient is near 1, the series returns to its mean slowly.
-• In a model with 2 or more AR coefficients, the sum of the
-coefficients determines the speed of mean reversion, and
-the series may also show an oscillatory pattern.
+A series displays autoregressive (AR) behavior if it apparently feels a “restoring force” that tends to pull it back toward its mean.
+* In an AR(1) model, the AR(1) coefficient determines how fast the series tends to return to its mean. If the 
+ coefficient is near zero, the series returns to its mean quickly; if the coefficient is near 1, the series 
+ returns to its mean slowly.
+* In a model with 2 or more AR coefficients, the sum of the coefficients determines the speed of mean reversion, 
+ and the series may also show an oscillatory pattern.
 
 **Interpretation of MA terms**
 
