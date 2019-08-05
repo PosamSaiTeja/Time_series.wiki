@@ -34,15 +34,18 @@ periods ago, i.e., it is not Y t – Y t-2 . Rather, it is the change-in-the-cha
 which is a measure of local “acceleration” rather than trend.
 
 
-**## Do you need both AR and MA terms?**
+**Do you need both AR and MA terms?**
+
 In general, you don’t: usually it suffices to use only one type or the other.
 Some series are better fitted by AR terms, others are better fitted by MA terms (at a given level of differencing).
 **Rough rules of thumb:**
+
 – If the stationarized series has positive autocorrelation at lag 1,AR terms often work best. If it has negative autocorrelation at lag 1,
 MA terms often work best.
 – An MA(1) term often works well to fine-tune the effect of anonseasonal difference, while an AR(1) term often works well to compensate for the lack of a nonseasonal difference, so the choice between them may depend on whether a difference has been used.
 
 **Interpretation of AR terms**
+
 • A series displays autoregressive (AR) behavior if it
 apparently feels a “restoring force” that tends to pull it
 back toward its mean.
@@ -55,6 +58,7 @@ coefficients determines the speed of mean reversion, and
 the series may also show an oscillatory pattern.
 
 **Interpretation of MA terms**
+
 • A series displays moving-average (MA) behavior if
 it apparently undergoes random “shocks” whose
 effects are felt in two or more consecutive periods.
@@ -65,6 +69,7 @@ the shock two periods ago that is still felt in the current
 period, and so on.
 
 **AR or MA? It depends!**
+
 • Whether a series displays AR or MA behavior often
 depends on the extent to which it has been
 differenced.
@@ -78,6 +83,7 @@ autocorrelation at lag 1, don’t difference again
 
 
 **Model-fitting steps**
+
 1. Determine the order of differencing
 2. Determine the numbers of AR & MA terms
 3. Fit the model—check to see if residuals are
@@ -90,6 +96,7 @@ AR/MA terms, until you reach the center (white noise).
 
 
 **Technical issues**
+
 • Backforecasting
 – Estimation algorithm begins by forecasting
 backward into the past to get start-up values
