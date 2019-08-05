@@ -26,8 +26,8 @@ The model may also include a constant term (or not)
 * No difference (d=0): y t = Y t
 * First difference (d=1): y t = Y t -Y t-1
 * Second difference (d=2):
- y t = (Y t  Y t-1 )  (Y t-1  Y t-2 )
-     = Y t  2Y t-1 + Y t-2
+ y t = (Y t - Y t-1 ) - (Y t-1 - Y t-2 )
+     = Y t - 2Y t-1 + Y t-2
 
 Note that the second difference is not just the change relative to two
 periods ago, i.e., it is not Y t – Y t-2 . Rather, it is the change-in-the-change,
@@ -38,6 +38,7 @@ which is a measure of local “acceleration” rather than trend.
 
 In general, you don’t: usually it suffices to use only one type or the other.
 Some series are better fitted by AR terms, others are better fitted by MA terms (at a given level of differencing).
+
 **Rough rules of thumb:**
 
 – If the stationarized series has positive autocorrelation at lag 1,AR terms often work best. If it has negative autocorrelation at lag 1,
