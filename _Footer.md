@@ -1,4 +1,4 @@
-# **# Auto-Regressive Integrated Moving Average**
+**# Auto-Regressive Integrated Moving Average**
 **  ARIMA models **
 Auto-Regressive Integrated Moving Averages 
 Are an adaptation of discrete-time filtering methods developed in 1930’s-1940’s by electrical engineers (Norbert Wiener et al.) 
