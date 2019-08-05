@@ -1,5 +1,6 @@
-**# Auto-Regressive Integrated Moving Average**
-**  ARIMA models **
+# ** Auto-Regressive Integrated Moving Average**
+
+## **  ARIMA models: **
 Auto-Regressive Integrated Moving Averages 
 Are an adaptation of discrete-time filtering methods developed in 1930’s-1940’s by electrical engineers (Norbert Wiener et al.) 
 Statisticians George Box and Gwilym Jenkins developed systematic methods for applying them to business & economic data in the 1970’s (hence the name “Box-Jenkins models”)
@@ -11,22 +12,21 @@ ARIMA -A series which needs to be differenced to be made stationary is an “int
  ARIMA-Lags of the stationarized series are called “autoregressive” (AR) terms.
 ARIMA-Lags of the forecast errors are called “moving average” (MA) terms.
 
-ARIMA terminology
-• A non-seasonal ARIMA model can be (almost)
-completely summarized by three numbers:
+**## ARIMA terminology:**
+A non-seasonal ARIMA model can be (almost) completely summarized by three numbers:
 p = the number of autoregressive terms
 d = the number of nonseasonal differences
 q = the number of moving-average terms
-• This is called an “ARIMA(p,d,q)” model
-• The model may also include a constant term (or not)
+This is called an “ARIMA(p,d,q)” model
+The model may also include a constant term (or not)
 
-ARIMA forecasting equation
-• Let Y denote the original series
-• Let y denote the differenced (stationarized) series
+**## ARIMA forecasting equation**
+Let Y denote the original series
+Let y denote the differenced (stationarized) series
 No difference (d=0): y t = Y t
-First difference (d=1): y t = Y t  Y t-1
+First difference (d=1): y t = Y t -Y t-1
 Second difference (d=2):
-y t = (Y t  Y t-1 )  (Y t-1  Y t-2 )
+ y t = (Y t  Y t-1 )  (Y t-1  Y t-2 )
      = Y t  2Y t-1 + Y t-2
 
 Note that the second difference is not just the change relative to two
@@ -34,22 +34,15 @@ periods ago, i.e., it is not Y t – Y t-2 . Rather, it is the change-in-the-cha
 which is a measure of local “acceleration” rather than trend.
 
 
-Do you need both AR and MA terms?
-• In general, you don’t: usually it suffices to use only
-one type or the other.
-• Some series are better fitted by AR terms, others
-are better fitted by MA terms (at a given level of
-differencing).
-• Rough rules of thumb:
-– If the stationarized series has positive autocorrelation at lag 1,
-AR terms often work best. If it has negative autocorrelation at lag 1,
+**## Do you need both AR and MA terms?**
+In general, you don’t: usually it suffices to use only one type or the other.
+Some series are better fitted by AR terms, others are better fitted by MA terms (at a given level of differencing).
+**Rough rules of thumb:**
+– If the stationarized series has positive autocorrelation at lag 1,AR terms often work best. If it has negative autocorrelation at lag 1,
 MA terms often work best.
-– An MA(1) term often works well to fine-tune the effect of a
-nonseasonal difference, while an AR(1) term often works well to
-compensate for the lack of a nonseasonal difference, so the choice
-between them may depend on whether a difference has been used.
+– An MA(1) term often works well to fine-tune the effect of anonseasonal difference, while an AR(1) term often works well to compensate for the lack of a nonseasonal difference, so the choice between them may depend on whether a difference has been used.
 
-Interpretation of AR terms
+**Interpretation of AR terms**
 • A series displays autoregressive (AR) behavior if it
 apparently feels a “restoring force” that tends to pull it
 back toward its mean.
