@@ -59,27 +59,16 @@ A series displays autoregressive (AR) behavior if it apparently feels a “resto
 
 **Interpretation of MA terms**
 
-• A series displays moving-average (MA) behavior if
-it apparently undergoes random “shocks” whose
-effects are felt in two or more consecutive periods.
-– The MA(1) coefficient is (minus) the fraction of last
-period’s shock that is still felt in the current period.
-– The MA(2) coefficient, if any, is (minus) the fraction of
-the shock two periods ago that is still felt in the current
-period, and so on.
+* A series displays moving-average (MA) behavior if it apparently undergoes random “shocks” whose effects are felt in two or more consecutive periods.
+* The MA(1) coefficient is (minus) the fraction of last period’s shock that is still felt in the current period.
+* The MA(2) coefficient, if any, is (minus) the fraction of the shock two periods ago that is still felt in the current period, and so on.
 
 **AR or MA? It depends!**
 
-• Whether a series displays AR or MA behavior often
-depends on the extent to which it has been
-differenced.
-• An “underdifferenced” series has an AR signature
-(positive autocorrelation)
-• After one or more orders of differencing, the
-autocorrelation will become more negative and an MA
-signature will emerge
-• Don’t go too far: if series already has zero or negative
-autocorrelation at lag 1, don’t difference again
+* Whether a series displays AR or MA behavior often depends on the extent to which it has been differenced.
+* An “underdifferenced” series has an AR signature (positive autocorrelation)
+* After one or more orders of differencing, the auto-correlation will become more negative and an MA signature will emerge.
+* Don’t go too far: if series already has zero or negative auto-correlation at lag 1, don’t difference again
 
 
 **Model-fitting steps**
@@ -97,18 +86,14 @@ AR/MA terms, until you reach the center (white noise).
 
 **Technical issues**
 
-• Backforecasting
-– Estimation algorithm begins by forecasting
-backward into the past to get start-up values
-• Unit roots
-– Look at sum of AR coefficients and sum of MA
-coefficients—if they are too close to 1 you may
-want to consider higher or lower of differencing
-• Overdifferencing
-– A series that has been differenced one too many
-times will show very strong negative
-autocorrelation and a strong MA signature,
-probably with a unit root in MA coefficients
+_Backforecasting:_
+
+Estimation algorithm begins by forecasting backward into the past to get start-up values
+_Unit roots:_
+
+Look at sum of AR coefficients and sum of MA coefficients—if they are too close to 1 you may want to consider higher or lower of differencing.
+_Overdifferencing:_
+A series that has been differenced one too many times will show very strong negative auto-correlation and a strong MA signature,probably with a unit root in MA coefficients.
 
 
 ***
